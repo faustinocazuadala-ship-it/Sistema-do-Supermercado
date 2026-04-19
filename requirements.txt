@@ -1,0 +1,23 @@
+# Tiuler - Dependências
+# O Tkinter e SQLite já vêm com o Python — não precisam ser instalados
+
+# Opcional - instale apenas se precisar das funcionalidades extras:
+# reportlab==4.2.0       # Para gerar PDF dos relatórios/faturas
+# pillow==10.3.0         # Para logos e imagens na interface
+# openpyxl==3.1.2        # Para exportar relatórios em Excel
+# bcrypt==4.1.2          # Para hash seguro de senhas de operadores
+# psycopg2-binary==2.9.9 # Driver PostgreSQL (se migrar do SQLite)
+# pyinstaller==6.6.0     # Para empacotar em .exe distribuível
+
+bcrypt==5.0.0
+charset-normalizer==3.4.6
+et_xmlfile==2.0.0
+greenlet==3.3.2
+openpyxl==3.1.5
+pillow==12.1.1
+pip==26.0.1
+psycopg2-binary==2.9.11
+reportlab==4.4.10
+SQLAlchemy 2.0.48
+ttkbootstrap==1.20.2
+typing_extensions==4.15.0
